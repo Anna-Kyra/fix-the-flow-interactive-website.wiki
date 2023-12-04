@@ -1,6 +1,6 @@
 Welcome to the fix-the-flow-interactive-website wiki!
 
-1. Analyseren
+[1. Analyseren](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/wiki/1.-Analyseren)
 2. Ontwerpen
 3. Bouwen
 4. Integreren
