@@ -67,11 +67,125 @@ function bgcolor() {
 ```
 
 * ClassList, QuerySelector, function()
-> Deze principes zijn toegepast op de UI event deeltaak: permalink
-> Deze principes zijn ook toegepast bij de micro interactie: permalink
+> Deze principes zijn toegepast op de UI event deeltaak: [link](https://anna-kyra.github.io/fix-the-flow-ui-events/)
+```JS
+// BACKGROUND COLOR VERANDEREN VAN BODY - CLICK
+let frontend = document.querySelector('a:nth-of-type(1)')
+let body = document.querySelector('body')
+
+frontend.addEventListener('click', bgcolor)
+
+function bgcolor() {
+  body.classList.toggle("green");
+  console.log("green")
+
+  if(this.innerHTML === "Frontend") {
+    this.innerHTML = "Groen"; // als er Frontend staat veranderd de innerHTML in Groen
+    console.log("groen_schrijf")
+  } else {
+    this.innerHTML = "Frontend"; // als er geen Frontend staat veranderd de innerHTML in Groen
+    console.log("frontend_schrijf")
+  }
+}
+```
+
+> Deze principes zijn ook toegepast bij de micro interactie: [permalink](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/blob/6fd4eb30ebcf9ba929e2b4dbcbe3ff7c0d480f34/scripts/script.js#L1-L43)
+```JS
+let cijfer = document.querySelector('output')
+let goal = document.querySelectorAll("input[type='checkbox']")
+
+
+let bereken = function() {
+    let totaal = 0;
+
+
+    let geselecteerdeGoals = document.querySelectorAll('input[type="checkbox"]:checked');
+    let nietGoals = document.querySelectorAll('input[type="checkbox"]:not(:checked)');
+
+
+    geselecteerdeGoals.forEach(function(item) {
+        totaal = totaal += 1;
+    });
+
+
+    cijfer.innerHTML = totaal;
+}
+
+
+
+
+goal.forEach(function(){
+    this.addEventListener('click', function(){
+        bereken();
+
+
+        let geselecteerdeGoals = document.querySelectorAll('input[type="checkbox"]:checked');
+        let nietGoals = document.querySelectorAll('input[type="checkbox"]:not(:checked)');
+
+
+        let max = 5;
+
+
+        if(geselecteerdeGoals.length >= max) {
+            nietGoals.forEach(function(otherCheckbox){
+                if(!otherCheckbox.checked){
+                    otherCheckbox.disabled = true;
+                    otherCheckbox.required = false;
+                }
+            });
+            console.log(nietGoals.length + "<")
+        } else {
+            nietGoals.forEach(function(otherCheckbox){
+                    otherCheckbox.disabled = false;
+                    otherCheckbox.required = true;
+            });
+            console.log(nietGoals.length + ">")
+        }
+    });
+});
+```
 
 * CSS states
-> CSS states zijn toegepast bij de buttons een de multiplechoice vragen van de micro interactie: link
+> CSS states zijn toegepast bij de buttons een de multiplechoice vragen van de micro interactie
+
+```CSS
+    &:hover {
+        filter: var(--btn-hover);
+    }
+
+    &:active{
+        filter: var(--btn-active);
+    }
+
+    &:disabled {
+        cursor: not-allowed;
+        opacity: 50%;
+    }
+
+    &:disabled:hover {
+        filter: none;
+    }
+
+```
+[permalink](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/blob/6fd4eb30ebcf9ba929e2b4dbcbe3ff7c0d480f34/styles/style.css#L143C1-L215)
+
+```CSS
+            & img {
+                max-width: 7em;
+                border-radius: var(--sec-radius);
+
+                &:hover {
+                    filter: var(--btn-hover);
+                }
+
+                &:active {
+                    filter: var(--btn-active);
+                }
+
+
+            }
+```
+[Permalink](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/blob/6fd4eb30ebcf9ba929e2b4dbcbe3ff7c0d480f34/styles/vragenlijst.css#L93-L106)
 
 # Niet gelukt:
 * Progressive disclosure
