@@ -21,7 +21,30 @@
 > De microinteractie is twee keer getest en voor de tweede keer met een scenario die twee eerste en één tweede jaars: [link](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/wiki/5.-Testen)
 
 * UI events
-> Heb de deeltaak gemaakt met mouse events waar ik 10 knoppen een interactie heb gegeven: link
+> Heb de deeltaak gemaakt met mouse events waar ik 10 knoppen een interactie heb gegeven: [link](https://anna-kyra.github.io/fix-the-flow-ui-events/)
+
+**Voorbeeld knop 1:**
+```JS
+// BACKGROUND COLOR VERANDEREN VAN BODY - CLICK
+let frontend = document.querySelector('a:nth-of-type(1)')
+let body = document.querySelector('body')
+
+frontend.addEventListener('click', bgcolor)
+
+function bgcolor() {
+  body.classList.toggle("green");
+  console.log("green")
+
+  if(this.innerHTML === "Frontend") {
+    this.innerHTML = "Groen"; // als er Frontend staat veranderd de innerHTML in Groen
+    console.log("groen_schrijf")
+  } else {
+    this.innerHTML = "Frontend"; // als er geen Frontend staat veranderd de innerHTML in Groen
+    console.log("frontend_schrijf")
+  }
+}
+```
+[Permalink](https://github.com/Anna-Kyra/fix-the-flow-ui-events/blob/e6b0c09bedf90baa4965075406a205dd0287e4d9/assets/script/main.js#L11C1-L28C2)
 
 * Forms
 > Heb een begin van een form gemaakt voor de eerste vraag van voor de vragenlijst van de opleiding. Dit kan nog meer uitgebreid worden: link
