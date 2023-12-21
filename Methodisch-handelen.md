@@ -47,16 +47,24 @@ function bgcolor() {
 [Permalink](https://github.com/Anna-Kyra/fix-the-flow-ui-events/blob/e6b0c09bedf90baa4965075406a205dd0287e4d9/assets/script/main.js#L11C1-L28C2)
 
 * Forms
-> Heb een begin van een form gemaakt voor de eerste vraag van voor de vragenlijst van de opleiding. Dit kan nog meer uitgebreid worden: link
+> Heb een begin van een form gemaakt voor de eerste vraag van voor de vragenlijst van de opleiding. Dit kan nog meer uitgebreid worden: [permalink](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/blob/6fd4eb30ebcf9ba929e2b4dbcbe3ff7c0d480f34/vragenlijst.html#L25-L117)
 
 * Nesting
-> Heb nu voor al mijn css nesting gebruikt. Ik vind dit erg handig voor het overzicht: voorbeeld permalink 
+> Heb nu voor al mijn css nesting gebruikt. Ik vind dit erg handig voor het overzicht: voorbeeld [permalink ](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/blob/6fd4eb30ebcf9ba929e2b4dbcbe3ff7c0d480f34/styles/vragenlijst.css#L37C1-L85C27)
 
 * Custom properties
-> Heb de custom properties die we voor de styleguide hebben gemaakt toegepast op mijn eigen site: permalink
+> Heb de custom properties die we voor de styleguide hebben gemaakt toegepast op mijn eigen site: [permalink](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/blob/6fd4eb30ebcf9ba929e2b4dbcbe3ff7c0d480f34/styles/style.css#L43-L74)
 
 * Labels
-> heb labels gebruikt voor de micro interactie/vragenlijst van de website: permalink
+> heb labels gebruikt voor de micro interactie/vragenlijst van de website: [permalink](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/blob/6fd4eb30ebcf9ba929e2b4dbcbe3ff7c0d480f34/vragenlijst.html#L25-L117)
+
+```HTML
+<label>
+  <input type="checkbox">
+  <!-- Goal-01 -->
+  <img src="styles/assets/images/SDG Icons 2019_WEB/E-WEB-Goal-01.png" alt="bedrijf">
+</label>
+```
 
 * ClassList, QuerySelector, function()
 > Deze principes zijn toegepast op de UI event deeltaak: permalink
