@@ -12,7 +12,7 @@
 
 # Gelukt:
 * Feedback, Feedforward
-> Deze principes heb ik uitlegt op mijn microinteractie: link
+> Deze principes heb ik uitlegt op mijn microinteractie: [link](https://github.com/Anna-Kyra/fix-the-flow-interactive-website/wiki/3.-Bouwen#user-interface)
 
 * Wireflow
 > Heb een wireflow gemaakt voor mijn micro interactie van de vragenlijst pagina: link
